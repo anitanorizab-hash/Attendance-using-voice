@@ -1,0 +1,5 @@
+Create me a project on student attendance, where it will be marked with the voice, if I call out roll number and name of the student. I should get autofilled for absentees and present people and should get auto detected.
+
+For this project, create me virtual environment
+
+create enf file to keep my secret key, gitignore file
